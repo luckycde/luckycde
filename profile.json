@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "login": "luckycde",
+  "seed": "#FFFFFF",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "projects",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Lucky Nurdiansyah",
+    "subtitle": "Not a Robot, Just a Tech Enthusiast",
+    "typing": true,
+    "avatarShape": "sunny",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Indonesia"
+      },
+      {
+        "icon": "brand:python",
+        "label": "Python"
+      },
+      {
+        "icon": "brand:cachyos",
+        "label": ""
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "school",
+        "label": "Third Semester Information Systems Student at STMIK Antar Bangsa"
+      },
+      {
+        "icon": "local_fire_department",
+        "label": "Passionate about Technology and Artificial Intelligence (AI)"
+      },
+      {
+        "icon": "monitoring",
+        "label": "Always eager to learn, explore new technologies, and develop new skills"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:pandas",
+            "label": "Pandas"
+          },
+          {
+            "icon": "brand:numpy",
+            "label": "NumPy"
+          },
+          {
+            "icon": "brand:scikitlearn",
+            "label": "Scikit-learn"
+          },
+          {
+            "icon": "brand:pytorch",
+            "label": "PyTorch"
+          },
+          {
+            "icon": "brand:tensorflow",
+            "label": "TensorFlow"
+          },
+          {
+            "icon": "brand:jupyter",
+            "label": "Jupyter Notebook"
+          },
+          {
+            "icon": "brand:googlecolab",
+            "label": "Google Colab"
+          },
+          {
+            "icon": "brand:kaggle",
+            "label": "Kaggle"
+          },
+          {
+            "icon": "brand:mysql",
+            "label": "MySQL"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [
+      "Object-Oriented-Programming",
+      "luckycde.github.io",
+      "luckycde"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": false
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/luckycde"
+      },
+      {
+        "icon": "brand:whatsapp",
+        "url": "https://wa.me/6285700714192?text=Halo%2C%20saya%20tertarik%20menghubungi%20Anda"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/xiera.ig"
+      }
+    ],
+    "variant": "chip",
+    "fill": "brand",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://luckycde.github.io/",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/luckycde?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}
